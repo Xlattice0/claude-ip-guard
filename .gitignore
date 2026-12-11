@@ -1,0 +1,14 @@
+# Build outputs & runtime artifacts
+ClaudeIPGuard.exe
+*.exe
+*.pdb
+
+# Local splash launcher runtime state & logs
+splash/launcher/config.json
+splash/launcher/last_rect.json
+splash/launcher/launcher.log
+
+# Temporary files
+*.log
+*.tmp
+.local/
